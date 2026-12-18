@@ -108,18 +108,6 @@ I care about the unglamorous parts that make software trustworthy. Clean data pi
 
 </div>
 
-## Contribution snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/uzair2244/uzair2244/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/uzair2244/uzair2244/output/github-contribution-grid-snake.svg" />
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/uzair2244/uzair2244/output/github-contribution-grid-snake.svg" />
-</picture>
-
-</div>
-
 ## Currently
 
 - Building **AI native products** where search, chat and automation share one clean data layer.
