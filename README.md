@@ -4,6 +4,8 @@
 
 <br />
 
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=22&duration=2600&pause=700&color=00E5FF&center=true&vCenter=true&width=760&lines=Building+AI+products+that+ship;Vector+search+over+132%2C266+repositories;Automating+daily+work+with+agents;Full+stack+web+and+mobile+delivery" alt="Building AI products that ship" />
+
 <a href="https://uzair-shahid.vercel.app"><img src="https://img.shields.io/badge/Portfolio-View_my_work-0891B2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/muhammad-uzair-shahid-rao"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://x.com/uxi_ee"><img src="https://img.shields.io/badge/X-%40uxi__ee-111827?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
@@ -105,6 +107,14 @@ I care about the unglamorous parts that make software trustworthy. Clean data pi
 <br />
 
 <img src="https://streak-stats.demolab.com?user=uzair2244&theme=tokyonight&hide_border=true&background=0B1226&ring=22D3EE&fire=34D399&currStreakLabel=22D3EE" alt="GitHub contribution streak" />
+
+</div>
+
+## Contribution snake
+
+<div align="center">
+
+<img src="./assets/snake.svg" alt="Animated contribution snake" width="100%" />
 
 </div>
 
